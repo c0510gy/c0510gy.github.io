@@ -111,6 +111,19 @@
   ],
   "publications": [
     {
+      "title": "Efficient and Reliable Recovery for Long-Term Standalone Hyperdimensional Computing via Deterministic Encoder Regeneration",
+      "authors": "S. Yun, H. Oh, J. Kang, P. Mercati, R. Hassan, R. Masukawa, W. Y. Chung, S. Angizi, N. Bastian, M. Imani",
+      "year": 2027,
+      "venue": "DATE",
+      "type": "conference",
+      "url": null,
+      "equalContribution": false,
+      "fullVenue": "IEEE/ACM Design Automation and Test in Europe Conference",
+      "acceptanceRate": 22.2,
+      "oralAcceptanceRate": null,
+      "extraDetail": null
+    },
+    {
       "title": "Learning Recoverable Neural Networks against Weight Corruption via Simple Zero-Sum Projection",
       "authors": "S. Yun, R. Masukawa, S. Jeong, H. Oh, N. Bastian, M. Imani",
       "year": 2026,
