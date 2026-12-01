@@ -68,7 +68,7 @@
   },
   "about": [
     "**Sanggeon Yun** is a Ph.D. candidate in Computer Science at the University of California, Irvine, where he conducts research in the Bio-Inspired Architecture and Systems Laboratory (BiasLab) under the guidance of **Professor Mohsen Imani**.",
-    "His research focuses on developing **efficient and robust machine-learning systems**, spanning robust machine learning, quantum machine learning, hyperdimensional computing, neuro-symbolic AI, and edge computing. He aims to address fundamental limitations of neural network-based models, including limited transparency and commonsense reasoning, susceptibility to hardware noise, and excessive power consumption. His work has appeared in leading venues including NeurIPS, TMLR, CVPR, WACV, ICASSP, ICCAD, DATE, and ISLPED.",
+    "His research focuses on developing **efficient and robust machine-learning systems**, spanning robust machine learning, quantum machine learning, hyperdimensional computing, neuro-symbolic AI, and edge computing. He aims to address fundamental limitations of neural network-based models, including limited transparency and commonsense reasoning, susceptibility to hardware noise, and excessive power consumption. His work has appeared in leading venues including NeurIPS, AAAI, TMLR, CVPR, WACV, ICASSP, ICCAD, DATE, and ISLPED.",
     "Outside his research, he occasionally enjoys competitive programming, solving problems using algorithms and data structures."
   ],
   "researchInterests": [
@@ -110,6 +110,32 @@
     }
   ],
   "publications": [
+    {
+      "title": "Hyperdimensional Neural Networks: Bridging Hyperdimensional Computing and Deep Neural Networks for Joint Bit-Flip Robustness and Performance Scaling",
+      "authors": "S. Yun, R. Masukawa, H. Oh, S. Jeong, R. Hassan, P. Mercati, M. Imani, N. Bastian, M. Imani",
+      "year": 2027,
+      "venue": "AAAI",
+      "type": "conference",
+      "url": null,
+      "equalContribution": false,
+      "fullVenue": "The 41st Annual AAAI Conference on Artificial Intelligence",
+      "acceptanceRate": null,
+      "oralAcceptanceRate": null,
+      "extraDetail": null
+    },
+    {
+      "title": "HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control",
+      "authors": "S. Yun, R. Hassan, R. Masukawa, S. Jeong, M. Imani, M. Imani",
+      "year": 2027,
+      "venue": "AAAI",
+      "type": "conference",
+      "url": null,
+      "equalContribution": false,
+      "fullVenue": "The 41st Annual AAAI Conference on Artificial Intelligence",
+      "acceptanceRate": null,
+      "oralAcceptanceRate": null,
+      "extraDetail": null
+    },
     {
       "title": "Efficient and Reliable Recovery for Long-Term Standalone Hyperdimensional Computing via Deterministic Encoder Regeneration",
       "authors": "S. Yun, H. Oh, J. Kang, P. Mercati, R. Hassan, R. Masukawa, W. Y. Chung, S. Angizi, N. Bastian, M. Imani",
