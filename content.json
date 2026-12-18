@@ -68,7 +68,7 @@
   },
   "about": [
     "**Sanggeon Yun** is a Ph.D. candidate in Computer Science at the University of California, Irvine, where he conducts research in the Bio-Inspired Architecture and Systems Laboratory (BiasLab) under the guidance of **Professor Mohsen Imani**.",
-    "His research focuses on developing **efficient and robust machine-learning systems**, spanning robust machine learning, quantum machine learning, hyperdimensional computing, neuro-symbolic AI, and edge computing. He aims to address fundamental limitations of neural network-based models, including limited transparency and commonsense reasoning, susceptibility to hardware noise, and excessive power consumption. His work has appeared in leading venues including AAAI, NeurIPS, TMLR, CVPR, WACV, ICASSP, ICCAD, DATE, and ISLPED.",
+    "His research focuses on developing **efficient and robust machine-learning systems**, spanning robust machine learning, quantum machine learning, hyperdimensional computing, neuro-symbolic AI, and edge computing. He aims to address fundamental limitations of neural network-based models, including limited transparency and commonsense reasoning, susceptibility to hardware noise, and excessive power consumption. His work has appeared in leading venues including AAAI, NeurIPS, TMLR, ICLR, CVPR, WACV, ICASSP, ICCAD, DATE, and ISLPED.",
     "Outside his research, he occasionally enjoys competitive programming, solving problems using algorithms and data structures."
   ],
   "researchInterests": [
@@ -137,8 +137,60 @@
       "extraDetail": null
     },
     {
+      "title": "Trident: How to Break Deep Reinforcement Learning Cyber Defenses (Agentic)",
+      "authors": "R. Masukawa, I. Bryant, A. Kazeminajafabadi, S. Yun, S. Jeong, H. Oh, N. Bastian, M. Imani, M. Imani",
+      "year": 2027,
+      "venue": "ICLR",
+      "type": "conference",
+      "url": "https://arxiv.org/pdf/2608.04317",
+      "equalContribution": false,
+      "fullVenue": "International Conference on Learning Representations",
+      "acceptanceRate": 24,
+      "oralAcceptanceRate": null,
+      "extraDetail": null
+    },
+    {
+      "title": "State-Centric Decision Process",
+      "authors": "S. Jeong, R. Masukawa, S. Yun, M. Imani, M. Imani",
+      "year": 2027,
+      "venue": "ICLR",
+      "type": "conference",
+      "url": "https://arxiv.org/pdf/2605.12755",
+      "equalContribution": false,
+      "fullVenue": "International Conference on Learning Representations",
+      "acceptanceRate": 24,
+      "oralAcceptanceRate": null,
+      "extraDetail": null
+    },
+    {
       "title": "Efficient and Reliable Recovery for Long-Term Standalone Hyperdimensional Computing via Deterministic Encoder Regeneration",
       "authors": "S. Yun, H. Oh, J. Kang, P. Mercati, R. Hassan, R. Masukawa, W. Y. Chung, S. Angizi, N. Bastian, M. Imani",
+      "year": 2027,
+      "venue": "DATE",
+      "type": "conference",
+      "url": null,
+      "equalContribution": false,
+      "fullVenue": "IEEE/ACM Design Automation and Test in Europe Conference",
+      "acceptanceRate": 22.4,
+      "oralAcceptanceRate": null,
+      "extraDetail": null
+    },
+    {
+      "title": "Decoupling Temporal Memory from Representational Width in Vector-Symbolic Computing via Legendre Memory",
+      "authors": "R. Masukawa, H. Oh, S. Yun, S. Jeong, H. Alimohamadi, M. Imani",
+      "year": 2027,
+      "venue": "DATE",
+      "type": "conference",
+      "url": "https://arxiv.org/pdf/2612.00269",
+      "equalContribution": false,
+      "fullVenue": "IEEE/ACM Design Automation and Test in Europe Conference",
+      "acceptanceRate": 22.4,
+      "oralAcceptanceRate": null,
+      "extraDetail": null
+    },
+    {
+      "title": "InfoHD: Dimension Regeneration Without Class Prototypes for Hyperdimensional Computing",
+      "authors": "W. Y. Chung, C. Yeung, S. Yun, H. J. Lillemark, D. Park, M. Imani",
       "year": 2027,
       "venue": "DATE",
       "type": "conference",
